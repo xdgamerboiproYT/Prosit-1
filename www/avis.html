@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Avis</title> 
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+    <header class="text-center">
+        <img src="image/logo.png" alt="Logo Lebonplan">
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="a-propos.html">A propos</a></li>
+                <li><a href="inscription.html">Inscription</a></li>
+                <li><a href="connexion.html">Connexion</a></li>
+                <li><a href="avis.html"class="active">Avis</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Votre avis nous intéresse</h1>
+        <h2>Description</h2>
+
+        <form action="#" method="post">
+
+            <p>
+                <label for="nom">Nom complet:</label>
+                <input id="nom" name="nom" type="text" required>
+            </p>
+
+            <p>
+                <label for="email">Adresse mail:</label>
+                <input id="email" name="email" type="email" required>
+            </p>
+
+            <p>
+                <label for="objet">Objet de la demande:</label>
+                <select id="objet" name="objet">
+                    <option value="produitachat">Produit acheté</option>
+                    <option value="servicecommercial">Service commercial</option>
+                    <option value="servicetechnique">Service technique</option>
+                    <option value="autres">Autres</option>
+                </select>
+            </p>
+
+            <p>
+                <legend>Catégories concernées :</legend>
+                <p></p>
+                <input type="checkbox" id="immo" name="cat" value="Immobilier"> <label for="immo">Immobilier</label><br>
+                <input type="checkbox" id="vehic" name="cat" value="Vehicules"> <label for="vehic">Véhicules</label><br>
+                <input type="checkbox" id="vete" name="cat" value="Vetements"> <label for="vete">Vêtements</label><br>
+                <input type="checkbox" id="multi" name="cat" value="Multimedia"> <label for="multi">Multimédia</label><br>
+                <input type="checkbox" id="maison" name="cat" value="Maison"> <label for="maison">Maison</label><br>
+                <input type="checkbox" id="loisir" name="cat" value="Loisirs"> <label for="loisir">Loisirs</label><br>
+                <input type="checkbox" id="serv" name="cat" value="Services"> <label for="serv">Services</label>
+            </p>
+
+            <p>
+                <label for="photo">Joindre une photo :</label><br>
+                <input type="file" id="photo" name="photo" accept="image/*">
+            </p>
+
+            <p>
+                <legend>Satisfaction globale :</legend>
+                <label for="satisfait">Satisfait</label>
+                <input type="radio" id="satisfait" name="satisfaction" value="oui" checked>
+                
+                <label for="pas_satisfait">Pas satisfait</label>
+                <input type="radio" id="pas_satisfait" name="satisfaction" value="non">
+            </p>
+
+            <p>
+                <label for="commentaires">Commentaires :</label><br>
+                <textarea id="commentaires" name="commentaires" rows="5" cols="40" placeholder="Dites-nous en plus..."></textarea>
+            </p>
+
+            <p>
+                <button type="submit">Envoyer</button>
+                <button type="reset">Effacer</button>
+            </p>
+        
+        </form>
+
+    </main>
+    
+    <footer class="footer">
+        <p>&copy; 2026 Lebonplan - Tous droits réservés.</p>
+    </footer>
+    
+</body>
+
+</html>

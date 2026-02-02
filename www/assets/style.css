@@ -1,0 +1,173 @@
+/*Classe pour centrer le logo*/
+.text-center {
+    text-align: center;
+}
+
+/*Barre de navigation*/
+.navbar {
+    background-color: rgb(0, 0, 0);
+    padding: 10px 15px;
+    font-family: "Century Gothic", AppleGothic, sans-serif;
+}
+
+.navbar ul {
+    list-style: none; 
+    margin: 0;
+    padding: 0;
+    display: flex; 
+    justify-content: center;
+}
+
+.navbar li {
+    margin: 0 15px;
+}
+
+/*Style des liens*/
+.navbar a {
+    color: rgb(252, 252, 252);
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.navbar a.active {
+    font-weight: bold;
+    color: orange;
+}
+
+/*bas de page*/
+.footer{
+    background-color :rgb(0, 0, 0);
+    margin-top : 100px;
+    padding : 20px 0;
+}
+
+.footer p {
+    text-align : center;
+    color :rgb(244, 244, 244);
+    font-style : italic;
+    font-size : 0.8em;
+}
+
+/*page d'acceuil*/
+
+.liste-catégories {
+    list-style : none;
+    display : flex;
+    text-align : center;
+}
+
+.liste-catégories li {
+    margin : 5px;
+}
+
+.liste-catégories li:not(:last-child)::after {
+    content : " - ";
+    margin-left : 10px;
+    color:rgb(0, 0, 0);
+}
+
+.table-annonces {
+    width : 100%;
+    border-collapse : collapse;
+    border : none;
+}
+.header {
+    background-color: black;
+    color: white;
+    padding : 12px;
+    text-align : center;
+    border : none;
+}
+
+.table-annonces td {
+    padding : 5px;
+    border : none;
+    text-align : center;
+}
+
+.table-annonces tbody tr:nth-child(even) {
+    background-color: #e4dede; 
+}
+
+.table-annonces tbody tr:nth-child(odd) {
+    background-color: rgb(198, 193, 193);
+}
+
+/*page à propos*/
+
+.flex-container {
+    display: flex;        
+    gap: 20px;            
+    margin: 10px 0;
+}
+
+.colonne {
+    flex: 1;
+    margin : 30px;
+    padding: 10px;
+    background-color: rgb(212, 210, 207);
+    color :rgb(0, 0, 0);
+    border-radius: 8px;
+}
+
+.colonne p {
+    text-align: center;
+}
+
+/*formulaire*/
+
+input[type="text"], 
+input[type="email"], 
+input[type="password"], 
+select, 
+textarea {
+    width: 100%;             
+    padding: 12px;           
+    border: 1px solid #ddd;  
+    border-radius: 6px;      
+    box-sizing: border-box;  
+    font-family: inherit;   
+    outline: none;           
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #000;      
+}
+
+textarea {
+    resize: none;            
+    min-height: 100px;
+}
+
+/*boutons*/
+button{
+    padding : 10px 25px;
+    border-radius : 4px;
+    cursor : pointer;
+    font-weight : bold;
+    border : none;
+}
+
+button[type="submit"] {
+    background-color: black;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background-color: #333; 
+}
+
+button[type="reset"] {
+    background-color: #f0f0f0;
+    color: #666;
+    margin-left: 10px;
+}
+
+button[type="reset"]:hover {
+    background-color: #e0e0e0;
+    color: #333;
+}
